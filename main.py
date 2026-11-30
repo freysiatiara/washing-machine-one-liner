@@ -6,7 +6,7 @@ Writes the funniest thing the washing machine would say to
 
 import os
 
-TEXT = "You set me to delicates like I'm fragile. I hurl your entire wardrobe around at 1,200 RPM for fun."
+TEXT = "You set me to delicates like I'm fragile. Relax — I only leak your secrets to the dryer."
 
 
 def main():
